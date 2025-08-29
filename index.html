@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gorakshnath Dalvi - Intern Developer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">&lt;/Gorakshnath&gt;</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <i class="fas fa-code"></i> Available for Internship
+                        </div>
+                        <h1>Hi, I'm Gorakshnath Dalvi</h1>
+                        <div class="subtitle">Aspiring Full Stack Developer</div>
+                        <p class="description">
+                            Computer Science student passionate about creating innovative web solutions. 
+                            Currently seeking internship opportunities to grow and contribute to amazing projects.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn-glow">View My Work</a>
+                            <a href="#contact" class="btn-outline">Get In Touch</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="profile-container">
+                            <div class="profile-ring"></div>
+                            <div class="profile-img">
+                                <img src="image.jpg" style="background-fit:cover;background-repeat:no-repeat; width:100%;position:relative; top: 110px; ">
+                                <!-- <i class="fas fa-user-graduate"></i> -->
+                            </div>
+                        </div>
+                        <div class="code-animation">
+                            <div class="code-line">const developer = {</div>
+                            <div class="code-line">&nbsp;&nbsp;name: "Gorakshnath Dalvi",</div>
+                            <div class="code-line">&nbsp;&nbsp;role: "Intern Developer",</div>
+                            <div class="code-line">&nbsp;&nbsp;passion: "Learning & Building"</div>
+                            <div class="code-line">};</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">About Me</h2>
+            <div class="row">
+                <div class="col-lg-6 fade-in">
+                    <div class="glass-card">
+                        <h3 class="mb-4" style="color: white;">My Journey</h3>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 1.5rem;">
+                            I'm a first year  Msc(Computer Science) student at Savitribai Phule Pune University with a passion for web development 
+                            and software engineering. My journey began with curiosity about how websites work, and it has 
+                            evolved into a deep love for creating digital experiences.
+                        </p>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 1.5rem;">
+                            Through coursework, personal projects, and online learning, I've developed skills in both 
+                            frontend and backend technologies. I'm eager to apply my knowledge in a real-world setting 
+                            and contribute to meaningful projects.
+                        </p>
+                        <div class="row text-center" style="color: white;">
+                            <div class="col-4">
+                                <h4 style="color: #4facfe;">10+</h4>
+                                <small>Projects Completed</small>
+                            </div>
+                            <div class="col-4">
+                                <h4 style="color: #4facfe;">6.9</h4>
+                                <small>GPA</small>
+                            </div>
+                            <div class="col-4">
+                                <h4 style="color: #4facfe;">1+</h4>
+                                <small>Years Learning</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in">
+                    <div class="glass-card">
+                        <h3 class="mb-4" style="color: white;">What I'm Looking For</h3>
+                        <div style="color: rgba(255, 255, 255, 0.8);">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-rocket me-3" style="color: #4facfe; font-size: 1.2rem;"></i>
+                                <span>Hands-on experience with real projects</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-users me-3" style="color: #4facfe; font-size: 1.2rem;"></i>
+                                <span>Mentorship from experienced developers</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-lightbulb me-3" style="color: #4facfe; font-size: 1.2rem;"></i>
+                                <span>Opportunity to learn new technologies</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-chart-line me-3" style="color: #4facfe; font-size: 1.2rem;"></i>
+                                <span>Growth in a collaborative environment</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-heart me-3" style="color: #4facfe; font-size: 1.2rem;"></i>
+                                <span>Contributing to impactful solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">My Technical Skills</h2>
+            
+            <!-- Frontend Skills -->
+            <div class="skills-category fade-in">
+                <h3 class="category-title">
+                    <i class="fas fa-palette"></i>Frontend Development
+                </h3>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-html5"></i>
+                                    </div>
+                                    HTML5
+                                </div>
+                                <div class="skill-percentage">95%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="95"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-css3-alt"></i>
+                                    </div>
+                                    CSS3
+                                </div>
+                                <div class="skill-percentage">95%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="95"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-bootstrap"></i>
+                                    </div>
+                                    Bootstrap
+                                </div>
+                                <div class="skill-percentage">96%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="96"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-js-square"></i>
+                                    </div>
+                                    JavaScript
+                                </div>
+                                <div class="skill-percentage">75%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-react"></i>
+                                    </div>
+                                    React
+                                </div>
+                                <div class="skill-percentage">70%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend Skills -->
+            <div class="skills-category fade-in">
+                <h3 class="category-title">
+                    <i class="fas fa-server"></i>Backend Development
+                </h3>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-node-js"></i>
+                                    </div>
+                                    Node.js
+                                </div>
+                                <div class="skill-percentage">85%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-php"></i>
+                                    </div>
+                                    PHP
+                                </div>
+                                <div class="skill-percentage">80%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    SQL
+                                </div>
+                                <div class="skill-percentage">85%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <div class="skill-name">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-leaf"></i>
+                                    </div>
+                                    MongoDB
+                                </div>
+                                <div class="skill-percentage">80%</div>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Skills -->
+            <div class="row mt-5">
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <div class="skill-name">Version Control</div>
+                        <div class="skill-level">Git, GitHub, GitLab</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="skill-name">Development Tools</div>
+                        <div class="skill-level">VS Code, Postman</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="skill-name">Responsive Design</div>
+                        <div class="skill-level">Mobile-First, Cross-Browser</div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="skill-name">Performance</div>
+                        <div class="skill-level">Optimization, SEO Basics</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">My Projects</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-tasks"></i>
+                            <div class="project-overlay">
+                                <div class="text-center">
+                                    <button class="btn btn-light btn-sm me-2" onclick="showProject('The Gloxy Website Clone is a static front-end project created using HTML ,CSS,BOOTSTRAP and JAVASCRIPT. The project is a replica of the original Gloxy website, focusing on building a responsive and visually appealing layout. It demonstrates skills in creating structured web pages, applying modern CSS styling, and implementing responsive design principles without using backend or JavaScript functionalities.')">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                    <button class="btn btn-outline-light btn-sm">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="project-title">Gloxy Webpage Clone Static Project</h4>
+                            <p class="project-description">
+                               Gloxy Website Clone is a static front-end project created using HTML and CSS.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">BOOTSTRAP</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-shopping-bag"></i>
+                            <div class="project-overlay">
+                                <div class="text-center">
+                                    <a href="https://gorakshanathdalvi.github.io/nagebaba/" target="_blank" class="btn btn-light btn-sm me-2" onclick="showProject('The Nagebaba Webpage Clone is a static front-end project developed using HTML,CSS,BOOTSTRAP and JAVASCRIPT. The project replicates the design and layout of the original Nagebaba website, focusing on building a structured, responsive, and visually consistent webpage. It highlights front-end development skills such as semantic HTML usage, CSS styling, responsive layouts, and attention to detail in UI design.')">
+                                        <i class="fas fa-eye"></i> View
+                                    </a>
+                                    <button class="btn btn-outline-light btn-sm">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="project-title">Nagebaba Webpage Clone Static Webpage</h4>
+                            <p class="project-description">
+                              Nagebaba Webpage Clone is a static front-end project developed using HTML and CSS. 
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">BOOTSTRAP</span>
+                                <span class="tech-tag">JAVASCRIPT</span>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-chart-bar"></i>
+                            <div class="project-overlay">
+                                <div class="text-center">
+                                    <button class="btn btn-light btn-sm me-2" onclick="showProject('The Waiter-less System is a digital restaurant ordering solution designed to replace the traditional waiter-based order-taking process. In this system, customers can directly place their food orders through a digital interface (web application/mobile/tablet) without the need for a waiter. The order is automatically sent to the kitchen panel, and the billing system is updated accordingly. This reduces waiting time, improves order accuracy, and enhances customer experience.')">
+                                        <i class="fas fa-eye"></i> View
+                                    </button>
+                                    <button class="btn btn-outline-light btn-sm">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="project-title">Water Less Restuarant</h4>
+                            <p class="project-description">
+                               Waiter-less System is a digital restaurant ordering solution designed to replace the traditional waiter-based order-taking process.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">Bootstrap</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">PHP(CI)</span>
+                                <span class="tech-tag">API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-blog"></i>
+                            <div class="project-overlay">
+                                <div class="text-center">
+                                    <a href="https://gorakshanathdalvi.github.io/" class="btn btn-light btn-sm me-2" onclick="showProject('The Takalkar Webpage Clone is a static front-end project developed using React.js. The project replicates the design and layout of the original Takalkar website. It mainly focuses on component-based development, reusability, and modern UI design using React. Since this is a static clone, no backend or dynamic data is integrated, but it demonstrates the ability to structure webpages in React with clean and reusable components.')">
+                                        <i class="fas fa-eye"></i> View
+                                    </a>
+                                    <button class="btn btn-outline-light btn-sm">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="project-title">Takalkar WebPage Clone</h4>
+                            <p class="project-description">
+                               Takalkar Webpage Clone is a static front-end project developed using React.js. 
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">BOOTSTRAP</span>
+                                <span class="tech-tag">REACT.JS</span>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-gamepad"></i>
+                            <div class="project-overlay">
+                                <div class="text-center">
+                                    <a href="https://masala-qdv8.onrender.com/" target="_blank" class="btn btn-light btn-sm me-2" onclick="showProject('The Malsala Webpage is a full-stack e-commerce website developed using Node.js and Express.js with a backend database. The system allows customers to browse products, view details, and manage their cart. It also includes an admin panel for product and order management. The project demonstrates skills in backend development, API integration, and session-based user management.')">
+                                        <i class="fas fa-eye"></i> View
+                                    </a>
+                                    <button class="btn btn-outline-light btn-sm">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4 class="project-title">Masala Webpage E-Commerce</h4>
+                            <p class="project-description">
+                               The Malsala Webpage is a full-stack e-commerce website developed using Node.js and Express.js with a backend database.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">BOOTSTRAP</span>
+                                <span class="tech-tag">JAVASCRIPT</span>
+                                <span class="tech-tag">NODE.JS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Let's Connect</h2>
+            <div class="row">
+                <div class="col-lg-8 fade-in">
+                    <div class="contact-form">
+                        <h4 class="mb-4" style="color: white;">Send Me a Message</h4>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-glow">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-4 fade-in">
+                    <div class="contact-info">
+                        <h4 class="mb-4" style="color: white;">Get In Touch</h4>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h6>Email</h6>
+                                <p>gorakshnathdalavi91@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h6>Phone</h6>
+                                <p>+9146848704</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h6>Location</h6>
+                                <p>Ahilyanagar</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <h6>University</h6>
+                                <p>Savitribai Phule Pune University</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="www.linkedin.com/in/gorakshnath-dalvi-1844802b0" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/gorakshanathdalvi" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/gorakshnath_dalvi9146/?igsh=MTExOWNzeWhrbzNzOA%3D%3D#" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 Gorakshnath Dalvi. Designed with ❤️ for my internship journey.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal fade" id="projectModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content" style="background: var(--glass-bg); border: 1px solid var(--glass-border); backdrop-filter: blur(20px); color: white;">
+                <div class="modal-header" style="border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                    <h5 class="modal-title" id="projectTitle"></h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="projectDescription"></p>
+                    <div class="mt-3">
+                        <span class="badge bg-success me-2">Live Demo</span>
+                        <span class="badge bg-primary">Source Code Available</span>
+                    </div>
+                </div>
+                <div class="modal-footer" style="border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn-glow">View Live Demo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+   
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'976976ffc7c53bc2',t:'MTc1NjQ0MzQxNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
